@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/brainlife/abcd-spec"><img src="https://img.shields.io/badge/ABCD_Spec-v1.1-green.svg" alt="ABCD Spec v1.1"></a>
-  <a href="https://doi.org/10.25663/brainlife.app.532"><img src="https://img.shields.io/badge/Brainlife-brainlife.app.532-blue.svg" alt="Run on brainlife.io"></a>
+  <a href="https://brainlife.io/app/6b0cea503f1eed74866a924e"><img src="https://img.shields.io/badge/Brainlife-0.2.1-blue.svg" alt="Run version 0.2.1 on brainlife.io"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-see_LICENSE-lightgrey.svg" alt="License"></a>
 </p>
 
@@ -24,7 +24,7 @@ Reads a TSV of time series (one column per node) and its JSON node metadata, com
 | **Outputs** | `generic/network` |
 | **Container** | `filsilva/cxnetwork:0.2.3` |
 | **Resources** | 1 CPUs |
-| **Run it** | [doi.org/10.25663/brainlife.app.532](https://doi.org/10.25663/brainlife.app.532) |
+| **Run it** | [Brainlife 0.2.1](https://brainlife.io/app/6b0cea503f1eed74866a924e) |
 
 #### Inputs
 
@@ -53,7 +53,7 @@ Reads a TSV of time series (one column per node) and its JSON node metadata, com
 
 ### On brainlife.io
 
-Open the App at [doi.org/10.25663/brainlife.app.532](https://doi.org/10.25663/brainlife.app.532), choose `generic/timeseries` from your project, set the parameters and press **Execute**. The results are saved to your project as `generic/network`.
+Open the App at [Brainlife 0.2.1](https://brainlife.io/app/6b0cea503f1eed74866a924e), choose `generic/timeseries` from your project, set the parameters and press **Execute**. The results are saved to your project as `generic/network`.
 
 ### Locally
 
@@ -78,7 +78,7 @@ To try the bundled data, copy `config-sample.json` to `config.json` before runni
 
 If you use this App, please cite it, the software it builds on and brainlife.io:
 
-- Time series to network. brainlife.io App. [doi:10.25663/brainlife.app.532](https://doi.org/10.25663/brainlife.app.532)
+- Time series to network. Original brainlife.io app. [doi:10.25663/brainlife.app.532](https://doi.org/10.25663/brainlife.app.532)
 - Bassett D. S., Sporns O. Network neuroscience. Nature Neuroscience 20(3):353 (2017). [doi:10.1038/nn.4502](https://doi.org/10.1038/nn.4502)
 - Abraham et al. Machine learning for neuroimaging with scikit-learn. *Frontiers in Neuroinformatics* 8 (2014). [doi:10.3389/fninf.2014.00014](https://doi.org/10.3389/fninf.2014.00014)
 - Hayashi S, Caron BA, Heinsfeld AS, et al. brainlife.io: a decentralized and open-source cloud platform to support neuroscience research. *Nature Methods* 21:809–813 (2024). [doi:10.1038/s41592-024-02237-2](https://doi.org/10.1038/s41592-024-02237-2)
